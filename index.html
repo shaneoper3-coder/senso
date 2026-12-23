@@ -27,6 +27,35 @@ h2{text-align:center;font:32px Georgia,serif;font-weight:normal;margin:45px 0 10
 button{background:#d5b77b;color:#15130f;border:0;padding:13px 18px;width:100%;font-weight:bold;cursor:pointer}
 .about{text-align:center;padding:55px 20px;color:#aaa;line-height:1.8}
 footer{text-align:center;padding:30px;border-top:1px solid #333;color:#888;font-size:12px}
+.categories {
+  max-width: 1050px;
+  margin: 35px auto;
+  padding: 0 18px;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 15px;
+}
+.category {
+  background: #1b1b19;
+  border: 1px solid #d5b77b;
+  padding: 35px 10px;
+  text-align: center;
+  color: #d5b77b;
+  text-decoration: none;
+}
+.category span {
+  display: block;
+  font: 25px Georgia,serif;
+  letter-spacing: 3px;
+}
+.category small {
+  display: block;
+  color: #aaa;
+  margin-top: 12px;
+}
+@media(max-width:600px) {
+  .categories { grid-template-columns: 1fr; }
+}
 </style>
 </head>
 <body>
@@ -41,11 +70,37 @@ footer{text-align:center;padding:30px;border-top:1px solid #333;color:#888;font-
 <p>Discover fragrances that match your mood,<br>your style and your personality.</p>
 </section>
 
-<h2>Our Collection</h2>
+<h2>Shop by Category</h2>
+<p class="intro">Find the fragrance that matches your style.</p>
+
+<div class="categories">
+  <a href="#men" class="category">
+    <span>MEN</span>
+    <small>Bold & Confident</small>
+  </a>
+  <a href="#women" class="category">
+    <span>WOMEN</span>
+    <small>Elegant & Captivating</small>
+  </a>
+  <a href="#unisex" class="category">
+    <span>UNISEX</span>
+    <small>Fragrances for Everyone</small>
+  </a>
+</div>
+
+<h2 id="men">Men's Collection</h2>
 <p class="intro">Explore our selected fragrance collection.</p>
 
 <div class="products" id="products"></div>
+<section id="women">
+  <h2>Women's Collection</h2>
+  <p class="intro">Coming soon. Stay tuned for new fragrances.</p>
+</section>
 
+<section id="unisex">
+  <h2>Unisex Collection</h2>
+  <p class="intro">Fragrances for everyone. Coming soon.</p>
+</section>
 <section class="about">
 <h2>About SENSO</h2>
 <p>Your scent. Your story. Your SENSO.<br>
