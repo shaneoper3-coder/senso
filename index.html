@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SENSO | Discover Your Signature</title>
+<meta name="description" content="Discover your signature fragrance at SENSO. Shop perfumes in the UAE.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#10100f;color:#f5f1e8;font-family:Arial,sans-serif}
+header{padding:24px 18px;text-align:center;border-bottom:1px solid #333}
+.logo{font:42px Georgia,serif;letter-spacing:9px;color:#d5b77b}
+header p{font-size:10px;letter-spacing:4px;color:#aaa}
+.hero{text-align:center;padding:75px 20px;background:linear-gradient(#171612,#10100f)}
+.hero h1{font:48px Georgia,serif;font-weight:normal}
+.hero h1 span{color:#d5b77b}
+.hero p{color:#aaa;line-height:1.7}
+h2{text-align:center;font:32px Georgia,serif;font-weight:normal;margin:45px 0 10px}
+.intro{text-align:center;color:#aaa;font-size:13px;padding:0 20px}
+.products{max-width:1050px;margin:35px auto;padding:0 18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{background:#1b1b19;border:1px solid #343127;padding:15px;text-align:center}
+.card img{width:100%;height:235px;object-fit:contain;background:#24231f}
+.card h3{font:21px Georgia,serif;font-weight:normal;min-height:48px}
+.details{font-size:12px;color:#aaa}
+.price{font:25px Georgia,serif;color:#d5b77b;margin:18px}
+button{background:#d5b77b;color:#15130f;border:0;padding:13px 18px;width:100%;font-weight:bold;cursor:pointer}
+.about{text-align:center;padding:55px 20px;color:#aaa;line-height:1.8}
+footer{text-align:center;padding:30px;border-top:1px solid #333;color:#888;font-size:12px}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">SENSO</div>
+<p>FRAGRANCE • STYLE • PERSONALITY</p>
+</header>
+
+<section class="hero">
+<h1>Find Your <span>Signature.</span></h1>
+<p>Discover fragrances that match your mood,<br>your style and your personality.</p>
+</section>
+
+<h2>Our Collection</h2>
+<p class="intro">Explore our selected fragrance collection.</p>
+
+<div class="products" id="products"></div>
+
+<section class="about">
+<h2>About SENSO</h2>
+<p>Your scent. Your story. Your SENSO.<br>
+Discover your next favourite fragrance with us.</p>
+<p>UAE • Perfume Collection</p>
+</section>
+
+<footer>
+© 2026 SENSO. All Rights Reserved.<br><br>
+CONTACT US ON WHATSAPP
+</footer>
+
+<script>
+const whatsapp = "971586296850";
+
+const perfumes = [
+{
+name:"Club de Nuit Intense Man",
+brand:"Armaf",
+size:"105ml • Eau de Toilette",
+price:120,
+image:"https://placehold.co/400x500/24231f/d5b77b?text=Club+de+Nuit"
+},
+{
+name:"Spicebomb Extreme",
+brand:"Viktor & Rolf",
+size:"90ml",
+price:285,
+image:"https://placehold.co/400x500/24231f/d5b77b?text=Spicebomb+Extreme"
+},
+{
+name:"The Most Wanted",
+brand:"Azzaro",
+size:"100ml • Parfum",
+price:290,
+image:"https://placehold.co/400x500/24231f/d5b77b?text=The+Most+Wanted"
+},
+{
+name:"Hawas Ice",
+brand:"Rasasi",
+size:"100ml • Eau de Parfum",
+price:100,
+image:"https://placehold.co/400x500/24231f/d5b77b?text=Hawas+Ice"
+},
+{
+name:"Pride Art of Universe",
+brand:"Lattafa",
+size:"100ml • Eau de Parfum",
+price:170,
+image:"https://placehold.co/400x500/24231f/d5b77b?text=Art+of+Universe"
+}
+];
+
+const container = document.getElementById("products");
+
+perfumes.forEach(p=>{
+const message = encodeURIComponent(
+`Hello SENSO! I would like to order ${p.name} (${p.size}) for AED ${p.price}. Is it available?`
+);
+container.innerHTML += `
+<div class="card">
+<img src="${p.image}" alt="${p.name}">
+<h3>${p.name}</h3>
+<p class="details">${p.brand}</p>
+<p class="details">${p.size}</p>
+<div class="price">AED ${p.price}</div>
+<button onclick="window.open('https://wa.me/${whatsapp}?text=${message}','_blank')">
+ORDER ON WHATSAPP
+</button>
+</div>`;
+});
+</script>
+
+</body>
+</html>
