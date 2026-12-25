@@ -6,27 +6,67 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SENSO | Discover Your Signature</title>
 <meta name="description" content="Discover your signature fragrance at SENSO. Shop perfumes in the UAE.">
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#10100f;color:#f5f1e8;font-family:Arial,sans-serif}
-header{padding:24px 18px;text-align:center;border-bottom:1px solid #333}
-.logo{font:42px Georgia,serif;letter-spacing:9px;color:#d5b77b}
-header p{font-size:10px;letter-spacing:4px;color:#aaa}
-.hero{text-align:center;padding:75px 20px;background:linear-gradient(#171612,#10100f)}
-.hero h1{font:48px Georgia,serif;font-weight:normal}
-.hero h1 span{color:#d5b77b}
-.hero p{color:#aaa;line-height:1.7}
-h2{text-align:center;font:32px Georgia,serif;font-weight:normal;margin:45px 0 10px}
-.intro{text-align:center;color:#aaa;font-size:13px;padding:0 20px}
-.products{max-width:1050px;margin:35px auto;padding:0 18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
-.card{background:#1b1b19;border:1px solid #343127;padding:15px;text-align:center}
-.card img{width:100%;height:235px;object-fit:contain;background:#24231f}
-.card h3{font:21px Georgia,serif;font-weight:normal;min-height:48px}
-.details{font-size:12px;color:#aaa}
-.price{font:25px Georgia,serif;color:#d5b77b;margin:18px}
-button{background:#d5b77b;color:#15130f;border:0;padding:13px 18px;width:100%;font-weight:bold;cursor:pointer}
-.about{text-align:center;padding:55px 20px;color:#aaa;line-height:1.8}
-footer{text-align:center;padding:30px;border-top:1px solid #333;color:#888;font-size:12px}
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #10100f;
+  color: #f5f1e8;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 24px 18px;
+  text-align: center;
+  border-bottom: 1px solid #333;
+}
+
+.logo {
+  font: 42px Georgia, serif;
+  letter-spacing: 9px;
+  color: #d5b77b;
+}
+
+header p {
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: #aaa;
+}
+
+.hero {
+  text-align: center;
+  padding: 75px 20px;
+  background: linear-gradient(#171612,#10100f);
+}
+
+.hero h1 {
+  font: 48px Georgia, serif;
+  font-weight: normal;
+}
+
+.hero h1 span { color: #d5b77b; }
+
+.hero p {
+  color: #aaa;
+  line-height: 1.7;
+}
+
+h2 {
+  text-align: center;
+  font: 32px Georgia, serif;
+  font-weight: normal;
+  margin: 45px 0 10px;
+}
+
+.intro {
+  text-align: center;
+  color: #aaa;
+  font-size: 13px;
+  padding: 0 20px;
+}
+
 .categories {
   max-width: 1050px;
   margin: 35px auto;
@@ -35,6 +75,7 @@ footer{text-align:center;padding:30px;border-top:1px solid #333;color:#888;font-
   grid-template-columns: repeat(3,1fr);
   gap: 15px;
 }
+
 .category {
   background: #1b1b19;
   border: 1px solid #d5b77b;
@@ -43,31 +84,142 @@ footer{text-align:center;padding:30px;border-top:1px solid #333;color:#888;font-
   color: #d5b77b;
   text-decoration: none;
 }
+
 .category span {
   display: block;
   font: 25px Georgia,serif;
   letter-spacing: 3px;
 }
+
 .category small {
   display: block;
   color: #aaa;
   margin-top: 12px;
 }
+
+.products {
+  max-width: 1050px;
+  margin: 35px auto;
+  padding: 0 18px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 22px;
+}
+
+.card {
+  background: #1b1b19;
+  border: 1px solid #343127;
+  padding: 15px;
+  text-align: center;
+  min-width: 0;
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  height: 235px;
+  object-fit: contain;
+  background: #24231f;
+}
+
+.image-placeholder {
+  height: 235px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #24231f;
+  color: #d5b77b;
+  font: 20px Georgia,serif;
+  letter-spacing: 3px;
+}
+
+.card h3 {
+  font: 21px Georgia,serif;
+  font-weight: normal;
+  min-height: 48px;
+}
+
+.details {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.price {
+  font: 25px Georgia,serif;
+  color: #d5b77b;
+  margin: 18px;
+}
+
+button {
+  background: #d5b77b;
+  color: #15130f;
+  border: 0;
+  padding: 13px 18px;
+  width: 100%;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e7cc91;
+}
+
+.about {
+  text-align: center;
+  padding: 55px 20px;
+  color: #aaa;
+  line-height: 1.8;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  border-top: 1px solid #333;
+  color: #888;
+  font-size: 12px;
+}
+
 @media(max-width:600px) {
-  .categories { grid-template-columns: 1fr; }
+  .categories {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 37px;
+  }
+
+  .products {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 12px;
+  }
+
+  .card {
+    padding: 10px;
+  }
+
+  .card img,
+  .image-placeholder {
+    height: 170px;
+  }
+
+  .card h3 {
+    font-size: 17px;
+  }
 }
 </style>
 </head>
+
 <body>
 
 <header>
-<div class="logo">SENSO</div>
-<p>FRAGRANCE • STYLE • PERSONALITY</p>
+  <div class="logo">SENSO</div>
+  <p>FRAGRANCE • STYLE • PERSONALITY</p>
 </header>
 
 <section class="hero">
-<h1>Find Your <span>Signature.</span></h1>
-<p>Discover fragrances that match your mood,<br>your style and your personality.</p>
+  <h1>Find Your <span>Signature.</span></h1>
+  <p>Discover fragrances that match your mood,<br>
+  your style and your personality.</p>
 </section>
 
 <h2>Shop by Category</h2>
@@ -78,10 +230,12 @@ footer{text-align:center;padding:30px;border-top:1px solid #333;color:#888;font-
     <span>MEN</span>
     <small>Bold & Confident</small>
   </a>
+
   <a href="#women" class="category">
     <span>WOMEN</span>
     <small>Elegant & Captivating</small>
   </a>
+
   <a href="#unisex" class="category">
     <span>UNISEX</span>
     <small>Fragrances for Everyone</small>
@@ -92,6 +246,7 @@ footer{text-align:center;padding:30px;border-top:1px solid #333;color:#888;font-
 <p class="intro">Explore our selected fragrance collection.</p>
 
 <div class="products" id="products"></div>
+
 <section id="women">
   <h2>Women's Collection</h2>
   <p class="intro">Coming soon. Stay tuned for new fragrances.</p>
@@ -101,83 +256,131 @@ footer{text-align:center;padding:30px;border-top:1px solid #333;color:#888;font-
   <h2>Unisex Collection</h2>
   <p class="intro">Fragrances for everyone. Coming soon.</p>
 </section>
+
 <section class="about">
-<h2>About SENSO</h2>
-<p>Your scent. Your story. Your SENSO.<br>
-Discover your next favourite fragrance with us.</p>
-<p>UAE • Perfume Collection</p>
+  <h2>About SENSO</h2>
+  <p>Your scent. Your story. Your SENSO.<br>
+  Discover your next favourite fragrance with us.</p>
+  <p>UAE • Perfume Collection</p>
 </section>
 
 <footer>
-© 2026 SENSO. All Rights Reserved.<br><br>
-CONTACT US ON WHATSAPP
+  © 2026 SENSO. All Rights Reserved.<br><br>
+  CONTACT US ON WHATSAPP
 </footer>
 
 <script>
 const whatsapp = "971586296850";
 
 const perfumes = [
-{
-name:"Club de Nuit Intense Man",
-brand:"Armaf",
-size:"105ml • Eau de Toilette",
-price:120,
-image:"IMG_3309.webp"
-},
-{
-name:"Spicebomb Extreme",
-brand:"Viktor & Rolf",
-size:"90ml",
-price:285,
-image:"IMG_3310.webp"
-},
-{
-name:"The Most Wanted",
-brand:"Azzaro",
-size:"100ml • Parfum",
-price:290,
-image:"IMG_3311.jpeg"
-},
-{
-name:"Hawas Ice",
-brand:"Rasasi",
-size:"100ml • Eau de Parfum",
-price:100,
-image:"IMG_3308.jpeg"
-},
-{
-name:"Pride Art of Universe",
-brand:"Lattafa",
-size:"100ml • Eau de Parfum",
-price:170,
-image:"IMG_3312.webp"
-},
-{
-name:"Supremacy Collector's Edition",
-brand:"Afnan",
-size:"100ml • Eau de Parfum",
-price:200,
-image:"supremacy.jpg"
-}
+  {
+    name: "Club de Nuit Intense Man",
+    brand: "Armaf",
+    size: "105ml • Eau de Toilette",
+    price: 120,
+    image: "IMG_3309.webp"
+  },
+  {
+    name: "Spicebomb Extreme",
+    brand: "Viktor & Rolf",
+    size: "90ml",
+    price: 285,
+    image: "IMG_3310.webp"
+  },
+  {
+    name: "The Most Wanted",
+    brand: "Azzaro",
+    size: "100ml • Parfum",
+    price: 290,
+    image: "IMG_3311.jpeg"
+  },
+  {
+    name: "Hawas Ice",
+    brand: "Rasasi",
+    size: "100ml • Eau de Parfum",
+    price: 100,
+    image: "IMG_3308.jpeg"
+  },
+  {
+    name: "Pride Art of Universe",
+    brand: "Lattafa",
+    size: "100ml • Eau de Parfum",
+    price: 170,
+    image: "IMG_3312.webp"
+  },
+  {
+    name: "Supremacy Collector's Edition",
+    brand: "Afnan",
+    size: "100ml • Eau de Parfum",
+    price: 200,
+    image: ""
+  }
 ];
 
 const container = document.getElementById("products");
 
-perfumes.forEach(p=>{
-const message = encodeURIComponent(
-`Hello SENSO! I would like to order ${p.name} (${p.size}) for AED ${p.price}. Is it available?`
-);
-container.innerHTML += `
-<div class="card">
-<img src="${p.image}" alt="${p.name}">
-<h3>${p.name}</h3>
-<p class="details">${p.brand}</p>
-<p class="details">${p.size}</p>
-<div class="price">AED ${p.price}</div>
-<button onclick="window.open('https://wa.me/${whatsapp}?text=${message}','_blank')">
-ORDER ON WHATSAPP
-</button>
-</div>`;
+perfumes.forEach(p => {
+
+  const card = document.createElement("div");
+  card.className = "card";
+
+  if (p.image) {
+    const img = document.createElement("img");
+    img.src = "./" + p.image;
+    img.alt = p.name;
+    img.loading = "lazy";
+
+    img.onerror = function() {
+      const placeholder = document.createElement("div");
+      placeholder.className = "image-placeholder";
+      placeholder.textContent = "SENSO";
+      this.replaceWith(placeholder);
+    };
+
+    card.appendChild(img);
+  } else {
+    const placeholder = document.createElement("div");
+    placeholder.className = "image-placeholder";
+    placeholder.textContent = "SENSO";
+    card.appendChild(placeholder);
+  }
+
+  const name = document.createElement("h3");
+  name.textContent = p.name;
+  card.appendChild(name);
+
+  const brand = document.createElement("p");
+  brand.className = "details";
+  brand.textContent = p.brand;
+  card.appendChild(brand);
+
+  const size = document.createElement("p");
+  size.className = "details";
+  size.textContent = p.size;
+  card.appendChild(size);
+
+  const price = document.createElement("div");
+  price.className = "price";
+  price.textContent = "AED " + p.price;
+  card.appendChild(price);
+
+  const button = document.createElement("button");
+  button.textContent = "ORDER ON WHATSAPP";
+
+  button.onclick = function() {
+    const message = encodeURIComponent(
+      `Hello SENSO! I would like to order ${p.name} (${p.size}) for AED ${p.price}. Is it available?`
+    );
+
+    window.open(
+      "https://wa.me/" + whatsapp + "?text=" + message,
+      "_blank"
+    );
+  };
+
+  card.appendChild(button);
+  container.appendChild(card);
+
 });
 </script>
 
