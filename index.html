@@ -402,6 +402,67 @@ perfumes.forEach(p => {
   card.appendChild(button);
   container.appendChild(card);
 
+});
+
+// WOMEN'S COLLECTION
+
+const womenContainer = document.getElementById("women-products");
+
+womenPerfumes.forEach(p => {
+  const card = document.createElement("div");
+  card.className = "card";
+
+  const img = document.createElement("img");
+  img.src = "./" + p.image;
+  img.alt = p.name;
+  img.loading = "lazy";
+
+  img.onerror = function() {
+    const placeholder = document.createElement("div");
+    placeholder.className = "image-placeholder";
+    placeholder.textContent = "SENSO";
+    this.replaceWith(placeholder);
+  };
+
+  card.appendChild(img);
+
+  const name = document.createElement("h3");
+  name.textContent = p.name;
+  card.appendChild(name);
+
+  const brand = document.createElement("p");
+  brand.className = "details";
+  brand.textContent = p.brand;
+  card.appendChild(brand);
+
+  const size = document.createElement("p");
+  size.className = "details";
+  size.textContent = p.size;
+  card.appendChild(size);
+
+  const price = document.createElement("div");
+  price.className = "price";
+  price.textContent = "AED " + p.price;
+  card.appendChild(price);
+
+  const button = document.createElement("button");
+  button.textContent = "ORDER ON WHATSAPP";
+
+  button.onclick = function() {
+    const message = encodeURIComponent(
+      `Hello SENSO! I would like to order ${p.name} (${p.size}) for AED ${p.price}. Is it available?`
+    );
+
+    window.open(
+      "https://wa.me/" + whatsapp + "?text=" + message,
+      "_blank"
+    );
+  };
+
+  card.appendChild(button);
+  womenContainer.appendChild(card);
+});
+
   </script>
 
 </body>
