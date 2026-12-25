@@ -402,7 +402,41 @@ perfumes.forEach(p => {
 
   card.appendChild(button);
   container.appendChild(card);
+const womenContainer = document.getElementById("women-products");
 
+womenPerfumes.forEach(p => {
+  const card = document.createElement("div");
+  card.className = "card";
+
+  const img = document.createElement("img");
+  img.src = "./" + p.image;
+  img.alt = p.name;
+
+  img.onerror = function() {
+    const placeholder = document.createElement("div");
+    placeholder.className = "image-placeholder";
+    placeholder.textContent = "SENSO";
+    this.replaceWith(placeholder);
+  };
+
+  card.appendChild(img);
+
+  card.innerHTML += `
+    <h3>${p.name}</h3>
+    <p class="details">${p.brand}</p>
+    <p class="details">${p.size}</p>
+    <div class="price">AED ${p.price}</div>
+    <button onclick="window.open(
+      'https://wa.me/${whatsapp}?text=' +
+      encodeURIComponent('Hello SENSO! I would like to order ${p.name} for AED ${p.price}. Is it available?'),
+      '_blank'
+    )">
+      ORDER ON WHATSAPP
+    </button>
+  `;
+
+  womenContainer.appendChild(card);
+});
 });
 </script>
 
